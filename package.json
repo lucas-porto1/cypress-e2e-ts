@@ -33,7 +33,7 @@
     "@types/node": "^24.13.3",
     "cypress": "^15.20.1",
     "cypress-mochawesome-reporter": "^5.0.0",
-    "dotenv": "^17.4.2",
+    "dotenv": "^18.0.10",
     "eslint": "^10.8.1",
     "eslint-plugin-cypress": "^7.0.0",
     "eslint-plugin-mocha": "^12.0.2",
